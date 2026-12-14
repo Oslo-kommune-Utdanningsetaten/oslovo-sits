@@ -24,7 +24,7 @@ Definisjon på fullført videregående skole etter integreringsforskriften:
 
 For mange av søkere med utdanning fra utlandet innebærer utdanningskravet på GSU-lista at de har ett års universitetsutdanning i tillegg til fullført videregående skole.  
 
-Les mer om dette – Vedlegg 1 
+Les mer om dette – [Vedlegg 1](https://oslo-kommune-utdanningsetaten.github.io/oslovo-sits/laerer/veileder_kartlg/#vedlegg-1-om-utdanning-pa-videregaende-niva) 
 
 ### Fullført høyere utdanning 
 
@@ -45,11 +45,11 @@ Les mer om dette – Vedlegg 1
 | GS   | Grunnskole   |
 | GENS   | Generell studiekompetanse   |
 
-## Rettighet 
+## Lovverk 
 
 Følgende registreres når søker er omfattet av integreringsloven (ev. Introduksjonsloven som fortsatt gjelder for personer som fikk første oppholdstillatelse før integreringslovens ikrafttredelse 01.01.2021). 
 
-- Lovverk: 
+Lovverk: 
 - Samfunnskunnskap:  
 - Frist/omfang norsk:  
 - Aktuell norskfrist: 
@@ -60,6 +60,17 @@ Frist for gratis norskopplæring løper fra første tilbud om opplæring jf. int
 ??? info "§ 32.Varighet og omfang av opplæring i norsk "
 
     Retten og plikten til opplæring for en deltager med oppholdstillatelse som nevnt i § 27 gjelder til deltageren har nådd et minimumsnivå i norsk etter § 31, men likevel ikke lenger enn tre år fra den datoen deltageren har fått tilbud om oppstart av opplæringen, med tillegg av godkjent permisjon. En deltager som har utdanning på videregående nivå eller høyere fra før, har ikke rett eller plikt til opplæring i lenger enn 18 måneder fra den datoen deltageren har fått tilbud om oppstart av opplæringen, med tillegg av godkjent permisjon. 
+
+Følgende registreres hvis søker har fått vedtak om forberedende opplæring for voksne (FOV) 
+
+Lovverk: 
+- Opplæringsloven 
+
+Kategori: Vedtak om FOV 
+
+Rett til forberedende opplæring for voksne vurderes etter §18-2 i 
+opplæringsloven. Søker må bo og ha folkeregistrert adresse i Oslo, være over 
+opplæringspliktig alder, og trenge opplæring på grunnskolens nivå. 
 
 ## Arbeidserfaring 
 
@@ -130,7 +141,13 @@ For andre enn nybegynnere i norsk er dette også del av kartlegging av norskkunn
 | Kun smarttelefon |  F.eks. sms/ringe/e-post/aviser/sosiale medier/kart/oversetting/Helsenorge/nettbank/NAV/spill). Trenger opplæring i bruk av PC.  |
 | Ikke kartlagt  | Digitale ferdigheter er ikke vurdert.  |
 
-For utdypende veiledning se Vedlegg 2 
+For utdypende veiledning se [Vedlegg 2](https://oslo-kommune-utdanningsetaten.github.io/oslovo-sits/laerer/veileder_kartlg/#vedlegg-2-utdypende-veiledning-for-digital-kartlegging)
+
+### Antatt RASK 
+
+Søkere som forventes å ha rask progresjon innenfor sin kategori for utdanning (NI, NG eller NV) merkes med "antatt rask progresjon". Begrunnelsen for denne vurderingen noteres under Tilleggsopplysninger i kartleggingsrapporten. 
+
+For utdypende veiledning se lenke til [Vedlegg 3](https://oslo-kommune-utdanningsetaten.github.io/oslovo-sits/laerer/veileder_kartlg/#vedlegg-3-antatt-rask-ved-inntakskartlegging)
 
 ## Siste vurdering av norsknivå 
 
@@ -189,7 +206,7 @@ Vi bruker skriftlig manuell test i matematikk. Alle fagtestene er utviklet av og
 - Begrunnelse for plassering i grunnopplæring i lesing og skriving (ALFA, LAT1 og LAT2) 
 - Informasjon om tidligere norskprøver og kurs i norsk 
 - Tidligere kartlagte søkere, kommentere utvikling/progresjon 
-- Begrunnelse for Rask, se egen veileder Vedlegg 3 
+- Begrunnelse for Rask, se egen veileder [Vedlegg 3](https://oslo-kommune-utdanningsetaten.github.io/oslovo-sits/laerer/veileder_kartlg/#vedlegg-3-antatt-rask-ved-inntakskartlegging) 
 - Selvoppgitt informasjon om behov for tilpasninger 
 - Anbefaling om samtale før oppstart 
 - Om samtalen er gjennomført med tolk 
